@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>よくある質問 | 徳美堂株式会社</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .page-header {
+            background-color: var(--color-primary);
+            color: white;
+            padding: 120px 0 60px;
+            text-align: center;
+        }
+
+        .page-title {
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+        }
+
+        .faq-section {
+            padding: var(--section-padding);
+            background-color: var(--color-bg-white);
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .faq-item {
+            margin-bottom: 20px;
+            border: 1px solid #eee;
+            border-radius: 8px;
+            overflow: hidden;
+        }
+
+        .faq-question {
+            background-color: white;
+            padding: 20px;
+            font-weight: 700;
+            cursor: pointer;
+            position: relative;
+            padding-right: 50px;
+            color: var(--color-primary);
+        }
+
+        .faq-question::after {
+            content: '+';
+            position: absolute;
+            right: 20px;
+            top: 50%;
+            transform: translateY(-50%);
+            font-size: 1.5rem;
+            color: var(--color-accent);
+        }
+
+        .faq-answer {
+            background-color: var(--color-bg-light);
+            padding: 20px;
+            display: none;
+            /* Initially hidden */
+            color: var(--color-text-dark);
+        }
+
+        .faq-item.active .faq-answer {
+            display: block;
+        }
+
+        .faq-item.active .faq-question::after {
+            content: '-';
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <a href="index.html" class="logo">
+                <i class="fa-solid fa-cloud"></i> Tokubido 徳美堂
+            </a>
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="nav-link">ホーム</a></li>
+                    <li><a href="service.html" class="nav-link">サービス・料金</a></li>
+                    <li><a href="flow.html" class="nav-link">ご利用の流れ</a></li>
+                    <li><a href="company.html" class="nav-link">会社概要</a></li>
+                    <li><a href="faq.html" class="nav-link active"
+                            style="color: var(--color-primary); border-bottom: 2px solid var(--color-primary);">よくある質問</a>
+                    </li>
+                </ul>
+            </nav>
+            <a href="#" class="contact-btn">お問い合わせ</a>
+        </div>
+    </header>
+
+    <div class="page-header">
+        <div class="container">
+            <h1 class="page-title">FAQ</h1>
+            <p>よくある質問</p>
+        </div>
+    </div>
+
+    <!-- FAQ Section -->
+    <section class="faq-section">
+        <div class="container">
+            <div class="faq-item">
+                <div class="faq-question">Q. AWSの公式代理店ですか？</div>
+                <div class="faq-answer">
+                    A.
+                    いいえ、当社はAWSの公式代理店（パートナー）ではありません。お客様のシステムの「技術基盤」として、AWS等のクラウドサービスを活用し、運用・保守等のサービスを提供しています。クラウドサービスの契約自体は当社で行い、お客様にはサービス全体としての利用料をご請求いたします。
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">Q. 最低利用期間はありますか？</div>
+                <div class="faq-answer">
+                    A. 基本的に最低利用期間の縛りはありません（キャンペーンプラン等を除く）。ただし、解約時は1ヶ月前までにご連絡いただく必要があります。
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">Q. 支払い方法は何がありますか？</div>
+                <div class="faq-answer">
+                    A. 銀行振込（請求書払い）に対応しています。クレジットカード払いについては順次対応予定です。
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">Q. 既存のサーバーからの移行は可能ですか？</div>
+                <div class="faq-answer">
+                    A. はい、可能です。現在のご利用環境（オンプレミス、他社レンタルサーバー等）の調査から行い、移行計画を立案いたします（別途費用がかかる場合があります）。
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">Q. 中国などの海外サーバーも利用できますか？</div>
+                <div class="faq-answer">
+                    A. はい、Alibaba CloudやTencent Cloudを活用することで、中国国内やアジア各国へのサーバー展開もスムーズに行えます。現地の法規制等についてもご相談ください。
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <h4>徳美堂株式会社</h4>
+                    <p>最適なクラウド環境で、<br>ビジネスの成長を支援します。</p>
+                </div>
+                <div class="footer-col">
+                    <h4>メニュー</h4>
+                    <ul>
+                        <li><a href="index.html">ホーム</a></li>
+                        <li><a href="service.html">サービス・料金</a></li>
+                        <li><a href="flow.html">ご利用の流れ</a></li>
+                        <li><a href="company.html">会社概要</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>サポート</h4>
+                    <ul>
+                        <li><a href="faq.html">よくある質問</a></li>
+                        <li><a href="legal.html">利用規約</a></li>
+                        <li><a href="privacy.html">プライバシーポリシー</a></li>
+                        <li><a href="#">お問い合わせ</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                &copy; 2026 Tokubido Co., Ltd. All Rights Reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Simple accordion for FAQ
+        document.querySelectorAll('.faq-question').forEach(item => {
+            item.addEventListener('click', () => {
+                const parent = item.parentElement;
+                parent.classList.toggle('active');
+            });
+        });
+    </script>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>

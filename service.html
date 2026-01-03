@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>サービス・料金 | 徳美堂株式会社</title>
+    <meta name="description" content="徳美堂株式会社のサービスと料金プランをご紹介します。AWSを中心としたマルチクラウド基盤を、初期費用無料・低価格で提供します。">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .page-header {
+            background-color: var(--color-primary);
+            color: white;
+            padding: 120px 0 60px;
+            text-align: center;
+        }
+
+        .page-title {
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+        }
+
+        .pricing-section {
+            padding: var(--section-padding);
+            background-color: var(--color-bg-light);
+        }
+
+        .pricing-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+        }
+
+        .pricing-card {
+            background: white;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            text-align: center;
+            position: relative;
+            border: 1px solid #eee;
+            transition: transform 0.3s;
+        }
+
+        .pricing-card:hover {
+            transform: translateY(-5px);
+            border-color: var(--color-accent);
+        }
+
+        .pricing-card.featured {
+            border: 2px solid var(--color-accent);
+            transform: scale(1.05);
+            z-index: 1;
+        }
+
+        .pricing-card.featured:hover {
+            transform: scale(1.05) translateY(-5px);
+        }
+
+        .badge {
+            position: absolute;
+            top: -15px;
+            left: 50%;
+            transform: translateX(-50%);
+            background-color: var(--color-accent);
+            color: var(--color-primary);
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-weight: 700;
+            font-size: 0.9rem;
+        }
+
+        .plan-name {
+            font-size: 1.5rem;
+            font-weight: 700;
+            margin-bottom: 20px;
+            color: var(--color-primary);
+        }
+
+        .plan-price {
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 30px;
+            color: var(--color-text-dark);
+        }
+
+        .plan-price span {
+            font-size: 1rem;
+            color: var(--color-text-dark-sub);
+        }
+
+        .plan-features {
+            text-align: left;
+            margin-bottom: 30px;
+        }
+
+        .plan-features li {
+            margin-bottom: 15px;
+            padding-left: 25px;
+            position: relative;
+        }
+
+        .plan-features li::before {
+            content: '\f00c';
+            font-family: 'Font Awesome 6 Free';
+            font-weight: 900;
+            position: absolute;
+            left: 0;
+            color: var(--color-accent);
+        }
+
+        .other-clouds {
+            padding: var(--section-padding);
+        }
+
+        .cloud-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .cloud-item {
+            text-align: center;
+            padding: 30px;
+            border: 1px solid #eee;
+            border-radius: 8px;
+        }
+
+        .cloud-icon {
+            font-size: 3rem;
+            color: var(--color-text-sub);
+            margin-bottom: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <a href="index.html" class="logo">
+                <i class="fa-solid fa-cloud"></i> Tokubido 徳美堂
+            </a>
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="nav-link">ホーム</a></li>
+                    <li><a href="service.html" class="nav-link active"
+                            style="color: var(--color-primary); border-bottom: 2px solid var(--color-primary);">サービス・料金</a>
+                    </li>
+                    <li><a href="flow.html" class="nav-link">ご利用の流れ</a></li>
+                    <li><a href="company.html" class="nav-link">会社概要</a></li>
+                    <li><a href="faq.html" class="nav-link">よくある質問</a></li>
+                </ul>
+            </nav>
+            <a href="#" class="contact-btn">お問い合わせ</a>
+        </div>
+    </header>
+
+    <div class="page-header">
+        <div class="container">
+            <h1 class="page-title">Service & Pricing</h1>
+            <p>サービス・料金プラン</p>
+        </div>
+    </div>
+
+    <!-- AWS Pricing -->
+    <section class="pricing-section">
+        <div class="container">
+            <h2 class="section-title">AWS 活用プラン</h2>
+            <p style="text-align: center; margin-bottom: 40px;">
+                世界シェアNo.1のAWS基盤を、用途に合わせた3つのプランで提供します。<br>
+                初期構築費用は無料、最低利用期間の縛りもありません。
+            </p>
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <h3 class="plan-name">Light Plan</h3>
+                    <div class="plan-price">30,000<span>円/月~</span></div>
+                    <ul class="plan-features">
+                        <li>小規模Webサイト向け</li>
+                        <li>EC2 (t3.medium相当)</li>
+                        <li>RDS (db.t3.micro)</li>
+                        <li>データ転送量 50GBまで込</li>
+                        <li>平日メールサポート</li>
+                    </ul>
+                    <a href="#" class="btn btn-outline">詳細を見る</a>
+                </div>
+
+                <div class="pricing-card featured">
+                    <div class="badge">おすすめ</div>
+                    <h3 class="plan-name">Standard Plan</h3>
+                    <div class="plan-price">80,000<span>円/月~</span></div>
+                    <ul class="plan-features">
+                        <li>コーポレートサイト・中規模アプリ</li>
+                        <li>ロードバランサー (ALB) 構成</li>
+                        <li>EC2 (t3.large相当) x 2 (冗長化)</li>
+                        <li>WAF / 自動バックアップ</li>
+                        <li>優先メールサポート</li>
+                    </ul>
+                    <a href="#" class="btn btn-primary">お問い合わせ</a>
+                </div>
+
+                <div class="pricing-card">
+                    <h3 class="plan-name">Enterprise</h3>
+                    <div class="plan-price">Ask<span></span></div>
+                    <ul class="plan-features">
+                        <li>大規模トラフィック・高負荷対応</li>
+                        <li>オートスケーリング構成</li>
+                        <li>専用線接続 (Direct Connect)</li>
+                        <li>24時間365日 監視・障害対応</li>
+                        <li>専任エンジニア担当</li>
+                    </ul>
+                    <a href="#" class="btn btn-outline">ご相談ください</a>
+                </div>
+            </div>
+            <p style="margin-top: 30px; font-size: 0.8rem; color: #666; text-align: right;">
+                ※価格は税抜表示です。※各プランはモデルケースであり、お客様の要件に応じてカスタマイズ可能です。</p>
+        </div>
+    </section>
+
+    <!-- Other Clouds -->
+    <section class="other-clouds">
+        <div class="container">
+            <h2 class="section-title">その他 対応クラウド</h2>
+            <p style="text-align: center; margin-bottom: 40px;">
+                AWS以外のクラウド基盤も、技術的な特性やコストメリットに応じてご提案可能です。<br>
+                特定のリージョン（中国など）への展開もサポートします。
+            </p>
+            <div class="cloud-grid">
+                <div class="cloud-item">
+                    <div class="cloud-icon"><i class="fa-brands fa-alipay"></i></div>
+                    <h3>Alibaba Cloud</h3>
+                    <p>中国・アジア圏への展開に強み。コストパフォーマンスに優れた構成が可能。</p>
+                </div>
+                <div class="cloud-item">
+                    <div class="cloud-icon"><i class="fa-solid fa-server"></i></div>
+                    <h3>Huawei Cloud</h3>
+                    <p>AI・IoT分野での活用に強み。最新の技術基盤を利用可能。</p>
+                </div>
+                <div class="cloud-item">
+                    <div class="cloud-icon"><i class="fa-brands fa-weixin"></i></div>
+                    <h3>Tencent Cloud</h3>
+                    <p>ゲーム・エンタメ領域に特化。大規模なネットワーク配信に最適。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <h4>徳美堂株式会社</h4>
+                    <p>最適なクラウド環境で、<br>ビジネスの成長を支援します。</p>
+                </div>
+                <div class="footer-col">
+                    <h4>メニュー</h4>
+                    <ul>
+                        <li><a href="index.html">ホーム</a></li>
+                        <li><a href="service.html">サービス・料金</a></li>
+                        <li><a href="flow.html">ご利用の流れ</a></li>
+                        <li><a href="company.html">会社概要</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>サポート</h4>
+                    <ul>
+                        <li><a href="faq.html">よくある質問</a></li>
+                        <li><a href="legal.html">利用規約</a></li>
+                        <li><a href="privacy.html">プライバシーポリシー</a></li>
+                        <li><a href="#">お問い合わせ</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                &copy; 2026 Tokubido Co., Ltd. All Rights Reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>

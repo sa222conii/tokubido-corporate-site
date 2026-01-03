@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ご利用の流れ | 徳美堂株式会社</title>
+    <meta name="description" content="徳美堂株式会社のクラウドサービスご利用までの流れをご案内します。お問い合わせから最短即日での利用開始も可能です。">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .page-header {
+            background-color: var(--color-primary);
+            color: white;
+            padding: 120px 0 60px;
+            text-align: center;
+        }
+
+        .page-title {
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+        }
+
+        .flow-section {
+            padding: var(--section-padding);
+            background-color: var(--color-bg-white);
+        }
+
+        .timeline {
+            position: relative;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 40px 0;
+        }
+
+        .timeline::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 4px;
+            height: 100%;
+            background-color: var(--color-bg-light);
+            z-index: 0;
+        }
+
+        .timeline-item {
+            display: flex;
+            justify-content: flex-end;
+            padding-right: 50%;
+            position: relative;
+            margin-bottom: 50px;
+        }
+
+        .timeline-item:nth-child(even) {
+            justify-content: flex-start;
+            padding-right: 0;
+            padding-left: 50%;
+        }
+
+        .timeline-content {
+            background: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            width: 90%;
+            position: relative;
+            z-index: 1;
+            border-left: 5px solid var(--color-accent);
+        }
+
+        .timeline-item:nth-child(even) .timeline-content {
+            border-left: none;
+            border-right: 5px solid var(--color-accent);
+        }
+
+        .timeline-step {
+            width: 50px;
+            height: 50px;
+            background-color: var(--color-primary);
+            color: var(--color-accent);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            font-size: 1.2rem;
+            position: absolute;
+            top: 20px;
+            right: -25px;
+            z-index: 2;
+        }
+
+        .timeline-item:nth-child(even) .timeline-step {
+            right: auto;
+            left: -25px;
+        }
+
+        .timeline-title {
+            font-size: 1.3rem;
+            font-weight: 700;
+            margin-bottom: 10px;
+            color: var(--color-primary);
+        }
+
+        .timeline-text {
+            color: var(--color-text-dark-sub);
+        }
+
+        .cta-section {
+            background-color: var(--color-bg-light);
+            padding: 80px 0;
+            text-align: center;
+        }
+
+        @media (max-width: 768px) {
+            .timeline::before {
+                left: 20px;
+            }
+
+            .timeline-item {
+                justify-content: flex-start;
+                padding-right: 0;
+                padding-left: 60px;
+            }
+
+            .timeline-item:nth-child(even) {
+                padding-left: 60px;
+            }
+
+            .timeline-content {
+                width: 100%;
+                border-left: 5px solid var(--color-accent);
+                border-right: none !important;
+            }
+
+            .timeline-step {
+                left: -5px;
+                right: auto !important;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <a href="index.html" class="logo">
+                <i class="fa-solid fa-cloud"></i> Tokubido 徳美堂
+            </a>
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="nav-link">ホーム</a></li>
+                    <li><a href="service.html" class="nav-link">サービス・料金</a></li>
+                    <li><a href="flow.html" class="nav-link active"
+                            style="color: var(--color-primary); border-bottom: 2px solid var(--color-primary);">ご利用の流れ</a>
+                    </li>
+                    <li><a href="company.html" class="nav-link">会社概要</a></li>
+                    <li><a href="faq.html" class="nav-link">よくある質問</a></li>
+                </ul>
+            </nav>
+            <a href="#" class="contact-btn">お問い合わせ</a>
+        </div>
+    </header>
+
+    <div class="page-header">
+        <div class="container">
+            <h1 class="page-title">Flow</h1>
+            <p>ご利用開始までの流れ</p>
+        </div>
+    </div>
+
+    <!-- Timeline -->
+    <section class="flow-section">
+        <div class="container">
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-step">01</div>
+                    <div class="timeline-content">
+                        <h3 class="timeline-title">お問い合わせ</h3>
+                        <p class="timeline-text">
+                            まずはお問い合わせフォームより、ご希望のクラウドサービスや利用目的、予想される規模感などをお知らせください。
+                        </p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-step">02</div>
+                    <div class="timeline-content">
+                        <h3 class="timeline-title">ヒアリング・ご提案</h3>
+                        <p class="timeline-text">
+                            担当者が詳細な要件をお伺いし、最適なクラウド基盤とプラン（構成、スペック、コスト試算など）をご提案いたします。
+                        </p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-step">03</div>
+                    <div class="timeline-content">
+                        <h3 class="timeline-title">お見積り・ご契約</h3>
+                        <p class="timeline-text">
+                            提案内容にご納得いただけましたら、正式なお見積書を発行いたします。契約手続きはオンラインで完結可能です。
+                        </p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-step">04</div>
+                    <div class="timeline-content">
+                        <h3 class="timeline-title">アカウント発行・開通</h3>
+                        <p class="timeline-text">
+                            ご契約後、クラウド環境のセットアップを行い、アクセス情報（アカウント）を発行いたします。最短で即日からの利用も可能です。
+                        </p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-step">05</div>
+                    <div class="timeline-content">
+                        <h3 class="timeline-title">利用開始</h3>
+                        <p class="timeline-text">
+                            ご利用開始となります。利用中の技術的な不明点やトラブルについては、サポート窓口までご連絡ください。
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-section">
+        <div class="container">
+            <h2 class="section-title">まずはご相談ください</h2>
+            <p style="margin-bottom: 30px;">
+                クラウド活用に関する疑問や不安、コストシミュレーションなど、<br>
+                お気軽にお問い合わせください。
+            </p>
+            <a href="#" class="btn btn-primary" style="padding: 15px 50px; font-size: 1.1rem;">お問い合わせフォームへ</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <h4>徳美堂株式会社</h4>
+                    <p>最適なクラウド環境で、<br>ビジネスの成長を支援します。</p>
+                </div>
+                <div class="footer-col">
+                    <h4>メニュー</h4>
+                    <ul>
+                        <li><a href="index.html">ホーム</a></li>
+                        <li><a href="service.html">サービス・料金</a></li>
+                        <li><a href="flow.html">ご利用の流れ</a></li>
+                        <li><a href="company.html">会社概要</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>サポート</h4>
+                    <ul>
+                        <li><a href="faq.html">よくある質問</a></li>
+                        <li><a href="legal.html">利用規約</a></li>
+                        <li><a href="privacy.html">プライバシーポリシー</a></li>
+                        <li><a href="#">お問い合わせ</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                &copy; 2026 Tokubido Co., Ltd. All Rights Reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>
